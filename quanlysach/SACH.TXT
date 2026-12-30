@@ -1,0 +1,3 @@
+SGK|a01|lu|ledun|None|1000.0|10|moi
+SGK|a02|ledun|ledun|None|10000.0|5|moi
+STK|b01|quan|ledun|None|100000.0|10|0.0
